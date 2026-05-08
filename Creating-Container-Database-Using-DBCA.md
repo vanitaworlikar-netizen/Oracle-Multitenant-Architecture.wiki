@@ -53,3 +53,6 @@
 
 **13. Summary**
 <img width="800" height="598" alt="image" src="https://github.com/user-attachments/assets/8af00cf1-6c52-4635-a632-9cdb73b6f60a" />
+
+**14. Progress Page**
+<img width="806" height="602" alt="image" src="https://github.com/user-attachments/assets/0a6578d6-d12b-4634-b4ff-4b00424ac671" />

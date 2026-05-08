@@ -22,5 +22,5 @@
 
 **4. Template**
 
-<img width="796" height="591" alt="image" src="https://github.com/user-attachments/assets/9db7ce5c-da41-45c6-959b-75f28ae19115" />
+<img width="799" height="603" alt="image" src="https://github.com/user-attachments/assets/20904f70-94f1-48b9-82e8-9af862919498" />
 

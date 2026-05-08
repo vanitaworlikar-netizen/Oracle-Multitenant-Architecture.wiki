@@ -5,8 +5,8 @@
 <img width="725" height="41" alt="image" src="https://github.com/user-attachments/assets/f4678a58-11d3-4c52-af82-59f17d73c0f2" />
 
 **Step 3: Start DBCA**
+
 <img width="675" height="22" alt="image" src="https://github.com/user-attachments/assets/75ab4d70-35a1-4299-9add-08e6abfbb375" />
   
-
 ***
 

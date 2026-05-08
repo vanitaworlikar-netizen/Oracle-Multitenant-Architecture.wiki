@@ -47,3 +47,6 @@
 
 <img width="797" height="596" alt="image" src="https://github.com/user-attachments/assets/bdd3672b-2412-4737-9510-94d71a5141b1" />
 <img width="757" height="582" alt="image" src="https://github.com/user-attachments/assets/98af6700-d105-4389-a849-28afeca6b305" />
+
+**12. Create Database**
+<img width="798" height="601" alt="image" src="https://github.com/user-attachments/assets/702b4cb0-d2f8-4ce6-88ad-082989740c50" />

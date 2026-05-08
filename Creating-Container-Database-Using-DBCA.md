@@ -46,3 +46,4 @@
 **11. Set Passwords**
 
 <img width="797" height="596" alt="image" src="https://github.com/user-attachments/assets/bdd3672b-2412-4737-9510-94d71a5141b1" />
+<img width="757" height="582" alt="image" src="https://github.com/user-attachments/assets/98af6700-d105-4389-a849-28afeca6b305" />

@@ -29,3 +29,5 @@
 
 **6. Enable Container Database**
 <img width="799" height="597" alt="image" src="https://github.com/user-attachments/assets/859da25f-a1ff-4cae-8c64-71693f0a4821" />
+
+**7. Set Passwords**

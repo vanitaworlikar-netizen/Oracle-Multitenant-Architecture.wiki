@@ -36,4 +36,9 @@
 **8. Data vault Option**
 <img width="792" height="596" alt="image" src="https://github.com/user-attachments/assets/1ff0db0b-d224-42f1-9b16-1d7a5572dfdc" />
 
+**9. Configure Memory**
+<img width="796" height="603" alt="image" src="https://github.com/user-attachments/assets/97f2f158-5d53-431f-8361-05620ff69ed4" />
+
+**10. Management Options**
+<img width="801" height="597" alt="image" src="https://github.com/user-attachments/assets/856e5abb-d958-47c4-99a3-8500de5df40c" />
 

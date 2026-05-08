@@ -9,4 +9,7 @@
 <img width="675" height="22" alt="image" src="https://github.com/user-attachments/assets/75ab4d70-35a1-4299-9add-08e6abfbb375" />
   
 ***
+**DBCA Steps**
 
+**1. Select Create Database**
+<img width="798" height="566" alt="image" src="https://github.com/user-attachments/assets/98a02cc4-17ef-4071-b96e-56a13cae1866" />

@@ -13,3 +13,6 @@
 
 **1. Select Create Database**
 <img width="797" height="599" alt="image" src="https://github.com/user-attachments/assets/e6d0408b-2b18-4473-9118-354a2037b59c" />
+
+**2. Select Advanced Configuration**
+<img width="800" height="512" alt="image" src="https://github.com/user-attachments/assets/65f73546-448f-4e4a-b34e-cae2307f4963" />

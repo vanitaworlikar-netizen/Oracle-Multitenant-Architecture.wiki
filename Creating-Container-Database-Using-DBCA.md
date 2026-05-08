@@ -28,4 +28,4 @@
 <img width="797" height="600" alt="image" src="https://github.com/user-attachments/assets/f28ab311-58ab-4d85-8377-ec27d1cf743e" />
 
 **6. Enable Container Database**
-<img width="800" height="595" alt="image" src="https://github.com/user-attachments/assets/208b904a-df0d-4ed9-a916-f4882ed16286" />
+<img width="799" height="597" alt="image" src="https://github.com/user-attachments/assets/859da25f-a1ff-4cae-8c64-71693f0a4821" />

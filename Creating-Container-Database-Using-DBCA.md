@@ -15,4 +15,5 @@
 <img width="797" height="599" alt="image" src="https://github.com/user-attachments/assets/e6d0408b-2b18-4473-9118-354a2037b59c" />
 
 **2. Select Advanced Configuration**
-<img width="804" height="600" alt="image" src="https://github.com/user-attachments/assets/9247e0f5-3a0e-4952-aebb-fc76b143c342" />
+<img width="798" height="599" alt="image" src="https://github.com/user-attachments/assets/f3bb01f5-13fe-4d97-be51-daf3bc6fd995" />
+

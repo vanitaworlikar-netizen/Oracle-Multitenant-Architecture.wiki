@@ -30,4 +30,6 @@
 **6. Enable Container Database**
 <img width="799" height="597" alt="image" src="https://github.com/user-attachments/assets/859da25f-a1ff-4cae-8c64-71693f0a4821" />
 
-**7. Set Passwords**
+**7. Network Configuration Details**
+<img width="853" height="595" alt="image" src="https://github.com/user-attachments/assets/d73513ba-845d-4207-9f2e-2d7009011c5c" />
+

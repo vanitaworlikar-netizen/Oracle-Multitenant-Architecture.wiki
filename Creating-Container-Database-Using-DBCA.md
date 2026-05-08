@@ -17,3 +17,5 @@
 **2. Select Advanced Configuration**
 <img width="798" height="599" alt="image" src="https://github.com/user-attachments/assets/f3bb01f5-13fe-4d97-be51-daf3bc6fd995" />
 
+**3. Database Type**
+<img width="793" height="599" alt="image" src="https://github.com/user-attachments/assets/c8c9ebd8-88f1-41ca-b20d-99557b079c2d" />

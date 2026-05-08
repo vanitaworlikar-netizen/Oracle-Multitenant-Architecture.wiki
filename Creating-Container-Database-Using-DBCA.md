@@ -33,3 +33,7 @@
 **7. Network Configuration Details**
 <img width="853" height="595" alt="image" src="https://github.com/user-attachments/assets/d73513ba-845d-4207-9f2e-2d7009011c5c" />
 
+**8. Data vault Option**
+<img width="792" height="596" alt="image" src="https://github.com/user-attachments/assets/1ff0db0b-d224-42f1-9b16-1d7a5572dfdc" />
+
+

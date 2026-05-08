@@ -23,3 +23,6 @@
 **4. Template**
 
 <img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/4ee355d5-87d9-4436-bb68-eac1cfde7b42" />
+
+**5. Database Details**
+<img width="797" height="600" alt="image" src="https://github.com/user-attachments/assets/f28ab311-58ab-4d85-8377-ec27d1cf743e" />

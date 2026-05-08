@@ -50,3 +50,6 @@
 
 **12. Create Database**
 <img width="798" height="601" alt="image" src="https://github.com/user-attachments/assets/702b4cb0-d2f8-4ce6-88ad-082989740c50" />
+
+**13. Summary**
+<img width="800" height="598" alt="image" src="https://github.com/user-attachments/assets/8af00cf1-6c52-4635-a632-9cdb73b6f60a" />
